@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 Claude Prompts لشركات B2B | Grow With Khalaf</title>
+<meta name="description" content="30 برومبت Claude لشركات B2B على 5 مراحل: العميل المثالي، العرض والتسعير، التسويق، المبيعات، والاحتفاظ بالعملاء. مجاني.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="30 Claude Prompts لشركات B2B">
+<meta property="og:description" content="من أول ما تحدّد عميلك، لحد ما تجدّد معاه العقد. انسخ، املا الأقواس، والصق.">
+<meta property="og:image" content="https://mohamedkhalafalla.github.io/gwk-claude-30-prompts/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#00273C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #00273C;
+  --navy-2: #0A3550;
+  --cyan: #16ECED;
+  --ice: #D2FFFF;
+  --orange: #FF660F;
+  --peach: #FAD9C6;
+  --white: #FFFFFF;
+  --ink: #00273C;
+  --muted: #48606E;
+  --line: #DCE6EA;
+  --soft: #F4FAFB;
+  --radius: 16px;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; overflow-x: clip; }
+body {
+  margin: 0;
+  font-family: 'Cairo', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  font-size: 18px;
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+a { color: inherit; }
+bdi, .en { unicode-bidi: isolate; }
+code { font-family: var(--mono); font-size: .85em; background: var(--ice); color: var(--navy); padding: 1px 7px; border-radius: 6px; direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+
+/* ---------- top bar ---------- */
+.topbar { position: sticky; top: 0; z-index: 20; background: rgba(0, 39, 60, .96); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(22, 236, 237, .14); }
+.topbar .in { max-width: 1180px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-weight: 900; direction: ltr; letter-spacing: .2px; }
+.brand .dot { width: 30px; height: 30px; border-radius: 9px; background: var(--cyan); color: var(--navy); display: grid; place-items: center; font-size: 15px; font-weight: 900; }
+.brand b { color: var(--cyan); }
+.btn { display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; padding: 12px 26px; font-weight: 800; font-size: 17px; text-decoration: none; border: 0; cursor: pointer; font-family: inherit; transition: transform .15s ease, box-shadow .15s ease; white-space: nowrap; }
+.btn:hover { transform: translateY(-1px); }
+.btn-cyan { background: var(--cyan); color: var(--navy); box-shadow: 0 0 34px rgba(22, 236, 237, .35); }
+.btn-ghost { background: transparent; color: var(--white); border: 1.5px solid rgba(255, 255, 255, .35); }
+.btn-navy { background: var(--navy); color: var(--white); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.topbar .btn { padding: 9px 20px; font-size: 15px; }
+
+/* ---------- hero ---------- */
+.hero {
+  background:
+    radial-gradient(rgba(255, 255, 255, .07) 2px, transparent 2px) 0 0 / 44px 44px,
+    radial-gradient(circle at 8% 4%, rgba(22, 236, 237, .24) 0%, transparent 42%),
+    var(--navy);
+  color: var(--white);
+  overflow: hidden;
+}
+.hero .in { max-width: 1180px; margin: 0 auto; padding: 44px 20px 0; display: grid; grid-template-columns: 1.25fr .75fr; gap: 24px; align-items: end; }
+.crumbs { font-size: 15px; color: rgba(255, 255, 255, .6); margin-bottom: 18px; }
+.crumbs span { margin: 0 6px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 800; color: var(--cyan); letter-spacing: .5px; border: 1px solid rgba(22, 236, 237, .4); border-radius: 999px; padding: 4px 14px; }
+.hero h1 { font-size: clamp(36px, 5.4vw, 62px); line-height: 1.3; font-weight: 900; margin: 18px 0 14px; }
+.hero h1 .hl { color: var(--orange); }
+.hero .lead { font-size: clamp(18px, 2vw, 22px); color: rgba(255, 255, 255, .82); margin: 0 0 26px; max-width: 640px; }
+.hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+.byline { display: flex; align-items: center; gap: 12px; padding-bottom: 44px; font-size: 15px; color: rgba(255, 255, 255, .7); }
+.byline .av { width: 44px; height: 44px; border-radius: 50%; background: var(--cyan); color: var(--navy); display: grid; place-items: center; font-weight: 900; font-size: 18px; }
+.byline strong { display: block; color: var(--white); font-size: 16px; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 4px; }
+.facts span::before { content: "✓"; color: var(--cyan); font-weight: 900; margin-left: 6px; }
+.hero-art { position: relative; align-self: end; display: flex; justify-content: center; min-height: 420px; }
+.hero-art img.me { width: min(420px, 100%); display: block; filter: drop-shadow(0 0 32px rgba(22, 236, 237, .35)); position: relative; z-index: 1; }
+.logos { position: absolute; top: 18px; inset-inline: 0; display: flex; justify-content: center; align-items: center; gap: 0; direction: ltr; z-index: 2; }
+.tile { width: 76px; height: 76px; border-radius: 20px; background: var(--white); display: grid; place-items: center; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+.tile img { width: 62%; height: 62%; }
+.link-line { width: 74px; height: 6px; background: repeating-linear-gradient(90deg, var(--cyan) 0 12px, transparent 12px 22px); border-radius: 4px; }
+
+/* ---------- layout ---------- */
+.wrap { max-width: 1180px; margin: 0 auto; padding: 48px 20px 30px; display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 56px; }
+article { min-width: 0; max-width: 780px; }
+aside.toc { position: sticky; top: 90px; align-self: start; font-size: 15px; line-height: 1.6; }
+.toc h4 { font-size: 13px; letter-spacing: .6px; color: var(--muted); margin: 0 0 10px; font-weight: 800; }
+.toc ol { list-style: none; margin: 0; padding: 0; border-right: 2px solid var(--line); }
+.toc li a { display: block; padding: 6px 14px; text-decoration: none; color: var(--muted); border-right: 2px solid transparent; margin-right: -2px; }
+.toc li a:hover { color: var(--navy); }
+.toc li a.on { color: var(--navy); font-weight: 800; border-right-color: var(--orange); }
+.toc-mobile { display: none; }
+
+article h2 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1.4; font-weight: 900; margin: 64px 0 14px; }
+article h2:first-of-type { margin-top: 8px; }
+article h2 .n { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--navy); color: var(--cyan); font-size: 20px; margin-left: 10px; vertical-align: 4px; }
+article h3 { font-size: 21px; font-weight: 800; margin: 34px 0 8px; }
+article p { margin: 0 0 16px; }
+article ul { padding-right: 22px; margin: 0 0 16px; }
+article li { margin-bottom: 6px; }
+.big { font-size: 20px; }
+.hl { color: var(--orange); }
+
+/* ---------- callouts ---------- */
+.callout { border-radius: var(--radius); padding: 20px 24px; margin: 24px 0; }
+.callout .label { font-size: 13px; font-weight: 900; letter-spacing: .6px; margin-bottom: 4px; display: block; }
+.callout p:last-child { margin-bottom: 0; }
+.callout.warn { background: var(--peach); }
+.callout.warn .label { color: #B8430A; }
+.callout.tip { background: var(--ice); }
+.callout.tip .label { color: var(--navy); }
+.callout.dark { background: var(--navy); color: var(--white); }
+.callout.dark .label { color: var(--cyan); }
+
+/* ---------- tables ---------- */
+.tbl { overflow-x: auto; margin: 18px 0 26px; border: 1px solid var(--line); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.7; }
+th { background: var(--navy); color: var(--white); text-align: right; font-weight: 800; font-size: 13px; letter-spacing: .5px; padding: 12px 16px; white-space: nowrap; }
+td { padding: 14px 16px; border-top: 1px solid var(--line); vertical-align: top; }
+tr:nth-child(even) td { background: var(--soft); }
+.agent { display: inline-block; direction: ltr; unicode-bidi: isolate; font-weight: 800; background: var(--ice); color: var(--navy); padding: 2px 10px; border-radius: 8px; white-space: nowrap; font-size: 15px; }
+.gloss { display: block; font-size: 13px; color: var(--muted); margin-top: 4px; }
+.pts { font-weight: 900; color: var(--orange); font-size: 20px; text-align: center; }
+.num { font-weight: 900; color: var(--orange); }
+.group-title { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 800; margin: 28px 0 0; }
+.group-title::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--cyan); box-shadow: 0 0 0 4px var(--ice); }
+
+/* ---------- prompt + code ---------- */
+.prompt { border: 1.5px solid var(--navy); border-radius: var(--radius); margin: 18px 0 26px; overflow: hidden; }
+.prompt-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--navy); color: var(--white); padding: 10px 14px 10px 10px; }
+.prompt-head .t { font-weight: 800; font-size: 15px; }
+.prompt-head .t small { color: var(--cyan); font-size: 12px; letter-spacing: .6px; margin-left: 8px; }
+.copy { font-family: inherit; font-weight: 800; font-size: 14px; background: var(--cyan); color: var(--navy); border: 0; border-radius: 999px; padding: 6px 16px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.copy.done { background: var(--white); }
+.prompt pre { margin: 0; padding: 18px 20px; white-space: pre-wrap; word-break: break-word; font-family: 'Cairo', sans-serif; font-size: 16px; line-height: 1.9; background: var(--soft); unicode-bidi: plaintext; }
+.prompt pre .ph { background: var(--peach); border-radius: 5px; padding: 0 4px; font-weight: 700; }
+.code { background: #001B2A; border-radius: var(--radius); margin: 14px 0 22px; overflow: hidden; }
+.code .prompt-head { background: #00121C; }
+.code pre { margin: 0; padding: 16px 20px; color: var(--ice); font-family: var(--mono); font-size: 15px; line-height: 1.8; direction: ltr; text-align: left; overflow-x: auto; white-space: pre; }
+.code pre .c { color: #6E8C99; }
+
+/* ---------- install tabs ---------- */
+.tabs { display: flex; gap: 6px; background: var(--soft); border: 1px solid var(--line); padding: 6px; border-radius: 999px; width: fit-content; max-width: 100%; margin: 18px 0 8px; }
+.tabs button { font-family: inherit; font-size: 16px; font-weight: 800; border: 0; background: transparent; color: var(--muted); padding: 8px 20px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.tabs button[aria-selected="true"] { background: var(--navy); color: var(--white); }
+.panel[hidden] { display: none; }
+.steps { counter-reset: s; list-style: none; padding: 0 !important; margin: 18px 0 !important; }
+.steps > li { counter-increment: s; position: relative; padding: 2px 52px 14px 0; margin: 0 !important; }
+.steps > li::before { content: counter(s); position: absolute; right: 0; top: 0; width: 36px; height: 36px; border-radius: 50%; background: var(--ice); color: var(--navy); font-weight: 900; display: grid; place-items: center; font-size: 17px; }
+.steps > li:not(:last-child)::after { content: ""; position: absolute; right: 17px; top: 40px; bottom: 4px; width: 2px; background: var(--line); }
+.download { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 20px 24px; margin: 20px 0; }
+.download .meta { font-size: 15px; color: rgba(255, 255, 255, .72); line-height: 1.6; }
+.download .meta strong { color: var(--white); font-size: 17px; display: block; direction: ltr; text-align: right; }
+
+/* ---------- agents cards ---------- */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 18px 0; }
+.card { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: var(--white); }
+.card .agent { margin-bottom: 6px; }
+a.card { display: block; text-decoration: none; color: inherit; transition: border-color .15s ease; }
+a.card:hover { border-color: var(--navy); }
+.card p { margin: 0; font-size: 15.5px; line-height: 1.75; color: #1D3B4B; }
+
+/* ---------- footer ---------- */
+.end {
+  background:
+    radial-gradient(rgba(255, 255, 255, .07) 2px, transparent 2px) 0 0 / 44px 44px,
+    radial-gradient(circle at 92% 0%, rgba(22, 236, 237, .22) 0%, transparent 40%),
+    var(--navy);
+  color: var(--white); margin-top: 40px;
+}
+.end .in { max-width: 1180px; margin: 0 auto; padding: 56px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.end h3 { font-size: clamp(26px, 3vw, 34px); font-weight: 900; margin: 0 0 6px; line-height: 1.4; }
+.end p { margin: 0; color: rgba(255, 255, 255, .75); }
+.end .row { display: flex; flex-wrap: wrap; gap: 12px; }
+.foot { text-align: center; font-size: 14px; color: rgba(255, 255, 255, .55); padding: 18px 20px 26px; border-top: 1px solid rgba(255, 255, 255, .08); direction: ltr; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 960px) {
+  .wrap { grid-template-columns: 1fr; gap: 0; padding-top: 28px; }
+  aside.toc { display: none; }
+  .toc-mobile { display: block; border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 18px; margin-bottom: 26px; background: var(--soft); }
+  .toc-mobile summary { cursor: pointer; font-weight: 800; padding: 10px 0; }
+  .toc-mobile ol { margin: 0 0 12px; padding-right: 22px; font-size: 16px; line-height: 1.9; }
+  .toc-mobile a { text-decoration: none; color: var(--navy); }
+  .hero .in { grid-template-columns: 1fr; padding-top: 28px; }
+  .hero-art { min-height: 0; order: -1; display: none; }
+  .byline { padding-bottom: 36px; }
+}
+/* On phones every table row becomes a card, so nothing scrolls sideways. */
+@media (max-width: 640px) {
+  .tbl { border: 0; border-radius: 0; overflow: visible; }
+  .tbl table, .tbl tbody, .tbl tr, .tbl td { display: block; width: 100%; }
+  .tbl thead { display: none; }
+  .tbl tr { border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin-bottom: 10px; background: var(--white) !important; }
+  .tbl tr td { background: none !important; border: 0; padding: 3px 0; }
+  .tbl td:first-child { font-weight: 700; }
+  .tbl td[data-l]:not(:first-child):not(:nth-child(2))::before { content: attr(data-l) ": "; color: var(--muted); font-size: 13px; font-weight: 800; }
+  .tbl td.pts { display: inline-block; width: auto; font-size: 17px; text-align: right; }
+  .tbl td.pts::after { content: " نقطة"; font-size: 13px; color: var(--muted); }
+  .tbl tr:has(td.pts) td:first-child { display: inline-block; width: auto; margin-left: 10px; }
+  .gloss { display: inline; margin: 0 8px 0 0; }
+}
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .topbar .btn { display: none; }
+  .hero .ctas .btn { width: 100%; justify-content: center; }
+  .callout { padding: 16px 18px; }
+  td, th { padding: 11px 12px; }
+  table { font-size: 15px; }
+  .tabs { width: 100%; }
+  .tabs button { flex: 1; padding: 8px 10px; font-size: 15px; }
+  .steps > li { padding-right: 46px; }
+}
+
+
+
+/* ---------- this page ---------- */
+.hero-art { align-self: center; min-height: 0; display: grid; place-items: center; }
+.big30 { width: 300px; height: 300px; border-radius: 72px; background: var(--white); display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 0 0 18px rgba(255, 102, 15, .18), 0 0 0 36px rgba(255, 102, 15, .06), 0 0 80px rgba(255, 102, 15, .4); }
+.big30 img { width: 84px; height: 84px; }
+.big30 b { font-size: 96px; font-weight: 900; color: var(--orange); line-height: 1; margin-top: 6px; }
+.big30 span { font-size: 24px; font-weight: 800; color: var(--navy); }
+.stages { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 0 0 8px; }
+.stages .st { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--white); text-decoration: none; color: var(--navy); line-height: 1.4; }
+.stages .st:hover { border-color: var(--orange); }
+.stages .st b { color: var(--orange); font-weight: 900; }
+.stages .st span { font-weight: 800; font-size: 15px; }
+article p.sub { margin-top: -6px; color: #4A6676; font-weight: 600; }
+.en-tag { display: inline-block; direction: ltr; font-size: 13px; font-weight: 800; background: var(--ice); color: var(--navy); border-radius: 999px; padding: 1px 12px; margin-left: 10px; }
+.ph-i { background: var(--peach); border-radius: 5px; padding: 0 4px; font-weight: 700; direction: ltr; unicode-bidi: isolate; }
+.prompt { margin: 12px 0 14px; }
+.prompt pre { direction: ltr; text-align: left; unicode-bidi: normal; font-size: 16.5px; line-height: 1.75; }
+.prompt-head .t { direction: ltr; }
+.steps > li .prompt { margin: 10px 0 12px; }
+@media (max-width: 860px) { .hero-art { display: none; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="in">
+    <a class="brand" href="#top"><span class="dot">G</span><span>Grow With <b>Khalaf</b></span></a>
+    <a class="btn btn-cyan" href="https://instagram.com/growithkhalaf">تابعني على Instagram</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="in">
+    <div>
+      <div class="crumbs">موارد<span>/</span>Claude<span>/</span>30 Prompts</div>
+      <span class="eyebrow">انسخ · املا الأقواس · الصق في Claude</span>
+      <h1><bdi dir="ltr"><span class="hl">30</span> Claude Prompts</bdi><br>لشركات <bdi>B2B</bdi></h1>
+      <p class="lead">من أول ما تحدّد عميلك، لحد ما تجدّد معاه العقد. 30 برومبت على 5 مراحل، وجنب كل واحد زرار نسخ.</p>
+      <div class="ctas">
+        <a class="btn btn-cyan" href="#setup">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          ابدأ من هنا
+        </a>
+        <a class="btn btn-ghost" href="#s1">روح للبرومبتات</a>
+      </div>
+      <div class="byline">
+        <div class="av">K</div>
+        <div>
+          <strong>من كاروسيل <bdi dir="ltr">30 Claude Prompts</bdi></strong>
+          <div class="facts"><span>مجاني</span><span>5 مراحل</span><span>يشتغل على أي خطة في Claude</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="big30"><img src="assets/logos/claude-color.svg" alt=""><b>30</b><span>Prompts</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <article>
+
+    <details class="toc-mobile">
+      <summary>في الصفحة دي</summary>
+      <ol data-toc></ol>
+    </details>
+
+    <div class="stages"><a class="st" href="#s1"><b>01</b><span>السوق والعميل المثالي</span></a><a class="st" href="#s2"><b>02</b><span>العرض والتسعير</span></a><a class="st" href="#s3"><b>03</b><span>التسويق والمحتوى</span></a><a class="st" href="#s4"><b>04</b><span>المبيعات والـ Outbound</span></a><a class="st" href="#s5"><b>05</b><span>الاحتفاظ والتوسّع</span></a></div>
+
+    <h2 id="setup"><span class="n">0</span>خلّي Claude يعرف شركتك</h2>
+    <p>البرومبتات فيها أقواس زي <span class="ph-i">[service]</span> و <span class="ph-i">[job title]</span>. ممكن تملاها كل مرة، أو تعرّف Claude على شركتك مرة واحدة وخلاص.</p>
+    <ol class="steps">
+      <li><b>اعمل Project في Claude.</b> من <bdi>claude.ai</bdi> ← <bdi>Projects</bdi> ← <bdi>Create project</bdi>، وسمّيه باسم شركتك.</li>
+      <li><b>الصق القالب ده في الـ instructions</b> بتاعة الـ Project بعد ما تملا الأقواس:
+        <div class="prompt"><div class="prompt-head"><span class="t">Project instructions <small>مرة واحدة بس</small></span><button class="copy">انسخ</button></div><pre>About my company:
+- We sell: <span class="ph">[service]</span>
+- To: <span class="ph">[job title]</span> at <span class="ph">[company type]</span> in <span class="ph">[market]</span>
+- Average deal size: <span class="ph">[amount]</span>
+- Main competitors: <span class="ph">[names]</span>
+- What makes us different: <span class="ph">[differentiator]</span>
+
+Use this context in every answer. Be specific to our market, skip generic advice, and answer in <span class="ph">[Arabic / English]</span>.</pre></div></li>
+      <li><b>افتح شات جوة الـ Project</b> وابدأ تنسخ البرومبتات. Claude هيرد على شركتك إنت، مش على شركة عامة.</li>
+    </ol>
+    <div class="callout tip"><p class="label">نصيحة</p><p>البرومبتات بالإنجليزي. لو عايز الرد بالعربي، زوّد في آخر البرومبت: <bdi>Answer in Arabic</bdi>. ولو الرد طلع عام، قوله: <bdi>Make it specific to our market</bdi>.</p></div>
+
+    <h2 id="s1"><span class="n">1</span>السوق والعميل المثالي</h2>
+<p class="sub"><span class="en-tag">ICP</span>اعرف مين بيدفع، ليه، وقد إيه السوق.</p>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 01</span><button class="copy">انسخ</button></div><pre>Act as a B2B strategist. We sell <span class="ph">[service]</span> in <span class="ph">[market]</span>. Define our 3 best customer segments, ranked by pain level and speed to buy.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 02</span><button class="copy">انسخ</button></div><pre>List the top 10 problems a <span class="ph">[job title]</span> in <span class="ph">[industry]</span> faces, ranked by how much they would pay to solve each one.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 03</span><button class="copy">انسخ</button></div><pre>Build a profile of the <span class="ph">[job title]</span>: goals, fears, how their success is measured, and who influences their buying decision.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 04</span><button class="copy">انسخ</button></div><pre>Compare us with 3 competitors: <span class="ph">[names]</span>. Where is the gap none of them is filling?</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 05</span><button class="copy">انسخ</button></div><pre>Write 10 interview questions for a current client that reveal why they bought from us, without leading the answer.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 06</span><button class="copy">انسخ</button></div><pre>Estimate the market size for <span class="ph">[service]</span> in <span class="ph">[country]</span> bottom-up: number of companies × average deal size. Show your maths.</pre></div><h2 id="s2"><span class="n">2</span>العرض والتسعير</h2>
+<p class="sub"><span class="en-tag">Offer</span>عرض واضح وسعر تقدر تدافع عنه بالأرقام.</p>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 07</span><button class="copy">انسخ</button></div><pre>Turn <span class="ph">[service]</span> into a clear offer: outcome, timeline, guarantee and price. Write it in 3 lines.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 08</span><button class="copy">انسخ</button></div><pre>Write 5 value propositions for <span class="ph">[service]</span> that a CEO understands in 5 seconds.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 09</span><button class="copy">انسخ</button></div><pre>Design 3 packages for <span class="ph">[service]</span>: starter, growth and full. What goes in each, and who is each one for?</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 10</span><button class="copy">انسخ</button></div><pre>Clients say we&#x27;re too expensive. Build an ROI calculation that proves <span class="ph">[service]</span> saves more than it costs.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 11</span><button class="copy">انسخ</button></div><pre>Turn these results into a case study: <span class="ph">[before / after / numbers]</span>. Use problem → solution → result.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 12</span><button class="copy">انسخ</button></div><pre>Write a one-pager for <span class="ph">[service]</span> I can send a CEO before our first call.</pre></div><h2 id="s3"><span class="n">3</span>التسويق والمحتوى</h2>
+<p class="sub"><span class="en-tag">LinkedIn</span>محتوى LinkedIn يجيب صانع القرار لحد عندك.</p>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 13</span><button class="copy">انسخ</button></div><pre>Create a 30-day LinkedIn content plan aimed at a <span class="ph">[job title]</span> in <span class="ph">[industry]</span>, with a hook for every post.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 14</span><button class="copy">انسخ</button></div><pre>Turn this case study into 5 LinkedIn posts, each from a different angle: <span class="ph">[paste]</span>.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 15</span><button class="copy">انسخ</button></div><pre>Write 10 hooks about <span class="ph">[problem]</span> that would stop a <span class="ph">[job title]</span> mid-scroll.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 16</span><button class="copy">انسخ</button></div><pre>Suggest 5 lead magnets (checklist, calculator, report) a <span class="ph">[job title]</span> would trade their email for.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 17</span><button class="copy">انسخ</button></div><pre>Write a 30-minute webinar script on <span class="ph">[topic]</span> that ends with an invitation to book a call.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 18</span><button class="copy">انسخ</button></div><pre>Find 15 keywords a <span class="ph">[job title]</span> searches on Google before buying <span class="ph">[service]</span>.</pre></div><h2 id="s4"><span class="n">4</span>المبيعات والـ Outbound</h2>
+<p class="sub"><span class="en-tag">Sales</span>من أول إيميل لحد البروبوزال.</p>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 19</span><button class="copy">انسخ</button></div><pre>Write a 4-step cold email sequence to a <span class="ph">[job title]</span> at a <span class="ph">[company type]</span>. Under 80 words per email.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 20</span><button class="copy">انسخ</button></div><pre>Write a LinkedIn connection note to a <span class="ph">[job title]</span>, under 200 characters, with no pitch.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 21</span><button class="copy">انسخ</button></div><pre>Write a discovery call script with 8 questions that uncover budget, pain, decision maker and timing.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 22</span><button class="copy">انسخ</button></div><pre>Write calm replies to these objections: too expensive, not now, we use <span class="ph">[competitor]</span>, just send a proposal.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 23</span><button class="copy">انسخ</button></div><pre>Write a follow-up to a prospect who went silent <span class="ph">[number]</span> days after our proposal, without sounding needy.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 24</span><button class="copy">انسخ</button></div><pre>Outline a proposal for <span class="ph">[client]</span>: problem, solution, phases, investment and next step.</pre></div><h2 id="s5"><span class="n">5</span>الاحتفاظ والتوسّع</h2>
+<p class="sub"><span class="en-tag">Retention</span>العميل يفضل، يجدّد، ويجيبلك غيره.</p>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 25</span><button class="copy">انسخ</button></div><pre>Write a 30-day onboarding plan for a new <span class="ph">[service]</span> client that gets them a quick first win.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 26</span><button class="copy">انسخ</button></div><pre>Create a monthly client report template that shows results and value in language a CEO cares about.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 27</span><button class="copy">انسخ</button></div><pre>Analyse why we lost these clients and suggest 3 fixes: <span class="ph">[paste reasons]</span>.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 28</span><button class="copy">انسخ</button></div><pre>Suggest 5 upsell or cross-sell offers for a client who has used <span class="ph">[service]</span> for <span class="ph">[duration]</span>.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 29</span><button class="copy">انسخ</button></div><pre>Write a message asking a happy client for a testimonial and a referral, without making it awkward.</pre></div>
+<div class="prompt"><div class="prompt-head"><span class="t">Prompt 30</span><button class="copy">انسخ</button></div><pre>Write 10 QBR questions that surface renewal and expansion opportunities.</pre></div>
+
+  </article>
+
+  <aside class="toc">
+    <h4>في الصفحة دي</h4>
+    <ol data-toc></ol>
+  </aside>
+</div>
+
+<section class="end">
+  <div class="in">
+    <div>
+      <h3>عايز أكتر من كدة؟</h3>
+      <p>كل أسبوع أدوات وبرومبتات جديدة لـ B2B Marketing والـ AI.</p>
+    </div>
+    <div class="row">
+      <a class="btn btn-cyan" href="https://instagram.com/growithkhalaf">تابعني على Instagram</a>
+      <a class="btn btn-ghost" href="#top">ارجع لفوق</a>
+    </div>
+  </div>
+  <div class="foot">© 2026 Grow With Khalaf · Claude is a trademark of Anthropic</div>
+</section>
+<script>
+// Table of contents, built from the h2s so the two copies never drift.
+const heads = [...document.querySelectorAll('article h2[id]')];
+document.querySelectorAll('[data-toc]').forEach(list => {
+  heads.forEach(h => {
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = '#' + h.id;
+    a.textContent = h.textContent.trim().replace(/^\d+/, '');
+    li.appendChild(a);
+    list.appendChild(li);
+  });
+});
+const tocLinks = [...document.querySelectorAll('aside.toc a')];
+const spy = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    tocLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  });
+}, {rootMargin: '-90px 0px -70% 0px'});
+heads.forEach(h => spy.observe(h));
+
+// Label each cell with its column header, for the stacked phone layout.
+document.querySelectorAll('.tbl table').forEach(t => {
+  const labels = [...t.querySelectorAll('thead th')].map(th => th.textContent);
+  t.querySelectorAll('tbody tr').forEach(tr => [...tr.children].forEach((td, i) => td.dataset.l = labels[i]));
+});
+
+// Install tabs.
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+tabs.forEach(t => t.addEventListener('click', () => {
+  tabs.forEach(x => {
+    const on = x === t;
+    x.setAttribute('aria-selected', on);
+    document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+  });
+}));
+
+// Copy buttons copy the plain text of the block below them (rule tags left out).
+document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+  let text = b.dataset.text;
+  if (!text) {
+    const box = b.closest('.prompt, .code, .email');
+    const src = box.querySelector('pre, .body').cloneNode(true);
+    src.querySelectorAll('.tag').forEach(t => t.remove());
+    text = src.matches('pre') ? src.innerText : [...src.querySelectorAll('p')].map(p => p.textContent.trim()).join('\n\n');
+  }
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const ta = Object.assign(document.createElement('textarea'), {value: text});
+    document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+  }
+  b.textContent = 'اتنسخ ✓'; b.classList.add('done');
+  setTimeout(() => { b.textContent = 'انسخ'; b.classList.remove('done'); }, 1600);
+}));
+</script>
+</body>
+</html>
